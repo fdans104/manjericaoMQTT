@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ktm7k0co2o7l"]
+
+[ext_resource type="Script" uid="uid://dhaj7ij6w4vc2" path="res://addons/mqtt/mqtt.gd" id="1_unkqx"]
+
+[node name="MQTT" type="Node" unique_id=1188550112]
+script = ExtResource("1_unkqx")
